@@ -357,7 +357,14 @@ footer a {
     display: none;
   }
 }
-/* Add this class to your CSS file */
+
+.project-card img {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
 .twitch-effect {
   animation: twitch 0.15s infinite;
 }
